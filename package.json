@@ -1,8 +1,12 @@
 {
   "name": "template-typescript-lib-monorepo",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
   "devDependencies": {
     "@changesets/cli": "^2.29.8",
     "ldenv": "^0.3.16",
